@@ -24,4 +24,4 @@ Finally it looks like this:
 ![](https://github.com/dmitryelj/Si4703-Arduino-Sketch-For-RDS-Spy/blob/master/Screenshots/RDS_spy.png) 
 
 Frequency can be changed via RDS Spy.
-Commands via serial connections are also available (see the code for details).
+Commands via serial port are also available (see the source code for details).
