@@ -16,7 +16,7 @@ Made by Dmitrii dmitryelj@gmail.com. 2016-07-03. Version 1.0
 
 2) Upload "Si4703_RDS_Spy.ino" sketch to Arduino
  
-3) Launch RDS Spy (http://rdsspy.com), select ASCII G Protocol data source in settings
+3) Launch RDS Spy (http://rdsspy.com), select ASCII G Protocol data source and proper COM port in settings
 
 4) Enjoy :)
 
